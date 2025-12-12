@@ -19,11 +19,11 @@
 // Strategy #2 be a standard listener...
 
 //Define monitoring strategy:  Pick ONE:  Uncomment one and comment-out the other
-#define SNIFFER
+#define SNIFFER 
 //#define LISTENER
 
 
-
+  
 void setup() {
   Serial.begin(115200);
   
