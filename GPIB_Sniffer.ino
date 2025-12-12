@@ -29,7 +29,7 @@ void setup() {
   
   #ifdef SNIFFER
     GPIBInitSniff();
-  #else
+  #elses
     #ifdef LISTENER
       GPIBInitListen();
     #else
